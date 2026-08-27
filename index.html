@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Musk | Artisanal Bakery & Restaurant | Tatibandh, Raipur</title>
+<meta name="description" content="Discover fresh sourdough, custom celebration cakes, fine patisserie, and multicuisine dining at Musk in Tatibandh, Raipur.">
+<meta property="og:title" content="Musk Bakery & Cafe Raipur">
+<meta property="og:image" content="https://images.unsplash.com/photo-1509440159596-0249088772ff">
+<meta name="theme-color" content="#C86D51">
+<link rel="icon" type="image/png" href="https://img.icons8.com/color/48/bakery.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Musk | Artisanal Bakery & Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --bg-cream: #FDFBF7;
+      --bg-warm: #F4EFEA;
+      --card-bg: #FFFFFF;
+      --text-main: #2C221E;
+      --text-muted: #6E6259;
+      --accent-terracotta: #C86D51;
+      --accent-sage: #8A9A86;
+      --accent-gold: #D4A359;
+      --border-color: #E6DCD3;
+      --shadow-soft: 0 10px 30px rgba(44, 34, 30, 0.05);
+      --shadow-hover: 0 15px 35px rgba(200, 109, 81, 0.12);
+      --radius: 12px;
+      --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Playfair Display', serif;
+      color: var(--text-main);
+      line-height: 1.25;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition);
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section-padding {
+      padding: 96px 0;
+    }
+
+    .text-center {
+      text-align: center;
+    }
+
+    .section-subtitle {
+      font-family: 'Alex Brush', cursive;
+      font-size: 2.2rem;
+      color: var(--accent-terracotta);
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    .section-desc {
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto 48px;
+      font-size: 1.05rem;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 32px;
+      border-radius: 50px;
+      font-weight: 500;
+      font-size: 0.95rem;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: var(--transition);
+      gap: 8px;
+    }
+
+    .btn-primary {
+      background-color: var(--accent-terracotta);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background-color: #B25A3E;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(200, 109, 81, 0.3);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      border-color: var(--text-main);
+      color: var(--text-main);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--text-main);
+      color: #FFFFFF;
+      transform: translateY(-2px);
+    }
+
+    .btn-sm {
+      padding: 8px 18px;
+      font-size: 0.85rem;
+    }
+
+    /* Header & Navigation */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background-color: rgba(253, 251, 247, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(230, 220, 211, 0.5);
+      transition: var(--transition);
+    }
+
+    .nav-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 80px;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: var(--text-main);
+    }
+
+    .logo span {
+      color: var(--accent-terracotta);
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 32px;
+    }
+
+    .nav-links a {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text-main);
+      position: relative;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background-color: var(--accent-terracotta);
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      color: var(--text-main);
+      cursor: pointer;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding-top: 140px;
+      padding-bottom: 80px;
+      background: linear-gradient(180deg, var(--bg-cream) 0%, var(--bg-warm) 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-content h1 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+    }
+
+    .hero-content p {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .hero-image-wrapper {
+      position: relative;
+    }
+
+    .hero-img {
+      border-radius: 200px 200px 20px 20px;
+      box-shadow: var(--shadow-soft);
+      object-fit: cover;
+      width: 100%;
+      height: 500px;
+    }
+
+    .hero-badge {
+      position: absolute;
+      bottom: -20px;
+      left: -20px;
+      background: var(--card-bg);
+      padding: 16px 24px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-hover);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .hero-badge-icon {
+      background-color: #FDF3F0;
+      color: var(--accent-terracotta);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    /* About Section */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .about-img-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .about-img-grid img {
+      border-radius: var(--radius);
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .about-img-grid img:nth-child(2) {
+      margin-top: 30px;
+    }
+
+    .about-features {
+      margin-top: 32px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .feature-item h4 {
+      font-size: 1.1rem;
+      margin-bottom: 4px;
+      color: var(--accent-terracotta);
+    }
+
+    .feature-item p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* Menu Categories */
+    .categories-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+    }
+
+    .category-card {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      padding: 32px 24px;
+      text-align: center;
+      border: 1px solid var(--border-color);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+
+    .category-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--accent-terracotta);
+    }
+
+    .category-icon {
+      width: 64px;
+      height: 64px;
+      background-color: var(--bg-warm);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      font-size: 1.8rem;
+    }
+
+    /* Products & Bestsellers */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 32px;
+    }
+
+    .product-card {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .product-tag {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      background: var(--accent-terracotta);
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 20px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .product-img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .product-details {
+      padding: 24px;
+    }
+
+    .product-title {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+
+    .product-desc {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .product-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .product-price {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--text-main);
+    }
+
+    /* Custom Cake Section */
+    .custom-cake {
+      background-color: var(--bg-warm);
+      position: relative;
+    }
+
+    .cake-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .cake-form-card {
+      background: var(--card-bg);
+      padding: 40px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: var(--bg-cream);
+      outline: none;
+      transition: var(--transition);
+    }
+
+    .form-control:focus {
+      border-color: var(--accent-terracotta);
+      background: #fff;
+    }
+
+    textarea.form-control {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    /* Reviews */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 32px;
+    }
+
+    .review-card {
+      background: var(--card-bg);
+      padding: 32px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border-color);
+      box-shadow: var(--shadow-soft);
+      position: relative;
+    }
+
+    .stars {
+      color: var(--accent-gold);
+      margin-bottom: 12px;
+    }
+
+    .review-text {
+      font-style: italic;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+      font-size: 0.95rem;
+    }
+
+    .reviewer {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .reviewer-name {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    /* Info / Location */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: flex-start;
+    }
+
+    .info-box {
+      background: var(--bg-warm);
+      padding: 40px;
+      border-radius: var(--radius);
+    }
+
+    .info-item {
+      margin-bottom: 24px;
+      display: flex;
+      gap: 16px;
+    }
+
+    .info-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .info-icon {
+      font-size: 1.5rem;
+      color: var(--accent-terracotta);
+    }
+
+    .map-placeholder {
+      width: 100%;
+      height: 380px;
+      background-color: #E2DAD2;
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .map-placeholder iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--text-main);
+      color: var(--bg-cream);
+      padding: 64px 0 32px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1.5fr;
+      gap: 48px;
+      margin-bottom: 48px;
+    }
+
+    .footer-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      color: var(--bg-cream);
+      margin-bottom: 16px;
+    }
+
+    .footer-desc {
+      color: #B5A89E;
+      font-size: 0.9rem;
+      max-width: 300px;
+    }
+
+    .footer-title {
+      color: var(--bg-cream);
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+
+    .footer-links {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 10px;
+    }
+
+    .footer-links a {
+      color: #B5A89E;
+      font-size: 0.9rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent-gold);
+    }
+
+    .social-links {
+      display: flex;
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .social-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--bg-cream);
+      transition: var(--transition);
+    }
+
+    .social-icon:hover {
+      background: var(--accent-terracotta);
+    }
+
+    .copyright {
+      text-align: center;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 32px;
+      color: #8C7E74;
+      font-size: 0.85rem;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 992px) {
+      .hero-grid, .about-grid, .cake-grid, .info-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .hero-content {
+        text-align: center;
+      }
+
+      .hero-btns {
+        justify-content: center;
+      }
+
+      .hero-content h1 {
+        font-size: 2.8rem;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+
+      .mobile-menu-btn {
+        display: block;
+      }
+
+      .section-padding {
+        padding: 64px 0;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-container">
+      <a href="#" class="logo">MUSK<span>.</span></a>
+      
+      <ul class="nav-links">
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#categories">Menu</a></li>
+        <li><a href="#bestsellers">Best Sellers</a></li>
+        <li><a href="#custom-cakes">Custom Cakes</a></li>
+        <li><a href="#visit">Visit Us</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#order" class="btn btn-primary btn-sm">Order Online</a>
+        <button class="mobile-menu-btn">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="section-subtitle">Artisanal & Handcrafted</span>
+        <h1>Baked with Love, Crafted to Perfection</h1>
+        <p>Step into Musk to experience golden, flaky pastries, slow-fermented sourdough, custom celebration cakes, and rich aromatic coffees made fresh every morning.</p>
+        <div class="hero-btns">
+          <a href="#bestsellers" class="btn btn-primary">Explore Bestsellers</a>
+          <a href="#custom-cakes" class="btn btn-secondary">Inquire Custom Cake</a>
+        </div>
+      </div>
+      <div class="hero-image-wrapper">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80" alt="Fresh Bakery Goods" class="hero-img">
+        <div class="hero-badge">
+          <div class="hero-badge-icon">★</div>
+          <div>
+            <strong>4.8 Rating</strong>
+            <p style="font-size: 0.8rem; color: var(--text-muted);">900+ Google Reviews</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section-padding">
+    <div class="container about-grid">
+      <div class="about-img-grid">
+        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=500&q=80" alt="Bakery Display">
+        <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=500&q=80" alt="Coffee and Cake">
+      </div>
+      <div>
+        <span class="section-subtitle">Welcome to Musk</span>
+        <h2 class="section-title">Where Tradition Meets Fine Patisserie</h2>
+        <p>At Musk, baking is an art form. We believe in wholesome, simple ingredients—organic flour, pure butter, and patience. Whether you're dropping by for your morning espresso, grabbing sourdough for dinner, or celebrating life's milestones, we welcome you like family.</p>
+        
+        <div class="about-features">
+          <div class="feature-item">
+            <h4>100% Fresh Daily</h4>
+            <p>Every single loaf and pastry is baked in-house before dawn.</p>
+          </div>
+          <div class="feature-item">
+            <h4>Women-Owned</h4>
+            <p>Proudly led, crafted, and served with warmth and precision.</p>
+          </div>
+          <div class="feature-item">
+            <h4>Premium Ingredients</h4>
+            <p>Rich Belgian chocolate, local dairy, and organic grains.</p>
+          </div>
+          <div class="feature-item">
+            <h4>Cozy Atmosphere</h4>
+            <p>Designed as your peaceful sanctuary away from the hustle.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Categories -->
+  <section id="categories" class="section-padding" style="background-color: var(--bg-warm);">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-subtitle">Freshly Baked Goods</span>
+        <h2 class="section-title">Explore Our Categories</h2>
+        <p class="section-desc">From rustic loaves to delicate macarons, discover our full array of artisanal delights.</p>
+      </div>
+
+      <div class="categories-grid">
+        <div class="category-card">
+          <div class="category-icon">🍞</div>
+          <h3>Artisanal Breads</h3>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 8px;">Sourdough, Focaccia, Brioche & Baguettes</p>
+        </div>
+        <div class="category-card">
+          <div class="category-icon">🥐</div>
+          <h3>Pastries & Croissants</h3>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 8px;">Butter, Almond, Pain au Chocolat</p>
+        </div>
+        <div class="category-card">
+          <div class="category-icon">🎂</div>
+          <h3>Custom Cakes</h3>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 8px;">Birthdays, Weddings & Special Events</p>
+        </div>
+        <div class="category-card">
+          <div class="category-icon">☕</div>
+          <h3>Coffee & Drinks</h3>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 8px;">Specialty Brews, Hot Chocolate & Teas</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Best Sellers -->
+  <section id="bestsellers" class="section-padding">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-subtitle">Customer Favorites</span>
+        <h2 class="section-title">Our Best Sellers</h2>
+        <p class="section-desc">Hand-picked treats our guests keep coming back for, baked fresh every morning.</p>
+      </div>
+
+      <div class="products-grid">
+        <div class="product-card">
+          <span class="product-tag">Must Try</span>
+          <img src="https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=500&q=80" alt="Tiramisu" class="product-img">
+          <div class="product-details">
+            <h3 class="product-title">Classic Tiramisu</h3>
+            <p class="product-desc">Espresso-soaked ladyfingers layered with rich mascarpone and cocoa powder.</p>
+            <div class="product-footer">
+              <span class="product-price">₹280</span>
+              <a href="#order" class="btn btn-primary btn-sm">Add to Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <span class="product-tag">Signature</span>
+          <img src="https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?auto=format&fit=crop&w=500&q=80" alt="Red Velvet Cake" class="product-img">
+          <div class="product-details">
+            <h3 class="product-title">Red Velvet Cream Cheese</h3>
+            <p class="product-desc">Moist cocoa sponge layered with silky, tangy cream cheese frosting.</p>
+            <div class="product-footer">
+              <span class="product-price">₹320</span>
+              <a href="#order" class="btn btn-primary btn-sm">Add to Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=500&q=80" alt="Butter Croissant" class="product-img">
+          <div class="product-details">
+            <h3 class="product-title">Butter Croissant</h3>
+            <p class="product-desc">Flaky, golden-brown layers made with pure French cultured butter.</p>
+            <div class="product-footer">
+              <span class="product-price">₹140</span>
+              <a href="#order" class="btn btn-primary btn-sm">Add to Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img src="https://images.unsplash.com/photo-1534432182912-638548dd79dd?auto=format&fit=crop&w=500&q=80" alt="Hot Chocolate" class="product-img">
+          <div class="product-details">
+            <h3 class="product-title">Classic Hot Chocolate</h3>
+            <p class="product-desc">Rich, velvety dark chocolate blend topped with toasted marshmallows.</p>
+            <div class="product-footer">
+              <span class="product-price">₹190</span>
+              <a href="#order" class="btn btn-primary btn-sm">Add to Order</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Custom Cake Inquiry Form -->
+  <section id="custom-cakes" class="section-padding custom-cake">
+    <div class="container cake-grid">
+      <div>
+        <span class="section-subtitle">Tailored For Your Special Moments</span>
+        <h2 class="section-title">Order a Custom Cake</h2>
+        <p>Planning a wedding, birthday, or anniversary? Let us create a show-stopping cake tailored to your dream aesthetic and favorite flavor profile.</p>
+        
+        <div style="margin-top: 32px;">
+          <div style="display: flex; gap: 16px; margin-bottom: 20px;">
+            <div style="font-size: 1.5rem;">✨</div>
+            <div>
+              <strong>Bespoke Designs</strong>
+              <p style="font-size: 0.9rem; color: var(--text-muted);">From modern minimal styles to intricate floral arrangements.</p>
+            </div>
+          </div>
+          <div style="display: flex; gap: 16px;">
+            <div style="font-size: 1.5rem;">🍓</div>
+            <div>
+              <strong>Dietary Customizations</strong>
+              <p style="font-size: 0.9rem; color: var(--text-muted);">Eggless, gluten-free, and vegan options available upon request.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cake-form-card">
+        <h3 style="margin-bottom: 24px;">Custom Cake Request</h3>
+        <form action="https://api.web3forms.com/submit" method="POST">
+  <!-- Paste your Web3Forms key inside the value quotes below -->
+  <input type="hidden" name="access_key" value="3d70298f-586f-44e2-ab4c-887bea96ecdf">
+  <input type="hidden" name="from_name" value="Musk Website Inquiry">
+
+  <div class="form-row">
+    <div class="form-group">
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="Name" class="form-control" placeholder="Jane Doe" required>
+    </div>
+    <div class="form-group">
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="Phone" class="form-control" placeholder="080853 74213" required>
+    </div>
+  </div>
+
+  <div class="form-row">
+    <div class="form-group">
+      <label for="date">Event Date</label>
+      <input type="date" id="date" name="Event Date" class="form-control" required>
+    </div>
+    <div class="form-group">
+      <label for="servings">Estimated Guests</label>
+      <input type="number" id="servings" name="Guests" class="form-control" placeholder="e.g. 15-20" required>
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label for="flavor">Preferred Flavor Profile</label>
+    <select id="flavor" name="Flavor" class="form-control">
+      <option>Red Velvet & Cream Cheese</option>
+      <option>Belgian Dark Chocolate</option>
+      <option>Vanilla Bean & Fresh Berries</option>
+      <option>Tiramisu & Espresso</option>
+      <option>Other (Specify in Notes)</option>
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label for="notes">Design Details & Vision</label>
+    <textarea id="notes" name="Details" class="form-control" placeholder="Describe colors, theme, or special instructions..."></textarea>
+  </div>
+
+  <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Inquiry</button>
+</form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-subtitle">Kind Words</span>
+        <h2 class="section-title">What Our Guests Say</h2>
+        <p class="section-desc">Real stories from coffee lovers and dessert enthusiasts visiting Musk.</p>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"The cafe has a very aesthetic and calming ambience with beautiful interiors. The coffees and bakery items are superior quality! Highly recommended for dates and peaceful evenings."</p>
+          <div class="reviewer">
+            <div class="reviewer-name">Shashwat Soni</div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Super fast service and amazingly delicious food. Their Red Velvet cake and Cappuccino combo is the best in town. Beautiful presentation and warm hospitality!"</p>
+          <div class="reviewer">
+            <div class="reviewer-name">Devanshu Chakravarty</div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Best restaurant and bakery! Quality and quantity both top notch. Love that they offer Chinese, Continental, and artisan baked desserts under one roof."</p>
+          <div class="reviewer">
+            <div class="reviewer-name">ST One Vlog</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location & Hours Section -->
+  <section id="visit" class="section-padding" style="background-color: var(--bg-warm);">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-subtitle">Visit Us</span>
+        <h2 class="section-title">Location & Hours</h2>
+        <p class="section-desc">Drop by for breakfast, late evening desserts, or order directly to your door.</p>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-box">
+          <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div>
+              <strong>Address</strong>
+              <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 4px;">
+                House No. -1, Surjeet Arcade, MIG 237, Near AIIMS, Sarvodaya Nagar, Tatibandh, Raipur, Chhattisgarh 492099
+              </p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">⏰</div>
+            <div>
+              <strong>Opening Hours</strong>
+              <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 4px;">
+                Monday – Sunday: 11:00 AM – 11:30 PM
+              </p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">📞</div>
+            <div>
+              <strong>Contact & Reservations</strong>
+              <p style="color: var(--text-muted); font-size: 0.95rem; margin-top: 4px;">
+                Phone: +91 80853 74213<br>
+                Email: hello@muskk.in
+              </p>
+            </div>
+          </div>
+
+          <div id="order" style="margin-top: 32px;">
+            <a href="https://swiggy.com" target="_blank" class="btn btn-primary" style="width: 100%;">Order Online on Swiggy</a>
+          </div>
+        </div>
+
+        <div class="map-placeholder">
+          <iframe 
+            src="https://maps.google.com/maps?q=Musk%20Restaurant%20Tatibandh%20Raipur&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+            allowfullscreen="" 
+            loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">MUSK.</div>
+          <p class="footer-desc">Crafting sweet moments, fresh artisanal breads, and unforgettable dining experiences in Raipur.</p>
+          <div class="social-links">
+            <a href="#" class="social-icon">IG</a>
+            <a href="#" class="social-icon">FB</a>
+            <a href="#" class="social-icon">WA</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#categories">Menu Categories</a></li>
+            <li><a href="#bestsellers">Best Sellers</a></li>
+            <li><a href="#custom-cakes">Custom Cakes</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Offerings</h4>
+          <ul class="footer-links">
+            <li><a href="#">Artisanal Breads</a></li>
+            <li><a href="#">Patisserie & Cakes</a></li>
+            <li><a href="#">Specialty Coffee</a></li>
+            <li><a href="#">Dine-in Restaurant</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Visit Us</h4>
+          <p style="color: #B5A89E; font-size: 0.9rem; margin-bottom: 12px;">Surjeet Arcade, Near AIIMS, Tatibandh, Raipur.</p>
+          <span style="color: var(--accent-gold); font-size: 0.9rem; font-weight: 500;">Open Daily till 11:30 PM</span>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <p>&copy; 2026 Musk Restaurant & Bakery. All Rights Reserved. Designed for food lovers.</p>
+      </div>
+    </div>
+  </footer>
+<!-- Category Modal Popup -->
+  <div id="categoryModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.6); z-index:2000; align-items:center; justify-content:center; padding:20px;">
+    <div style="background:var(--card-bg); width:100%; max-width:500px; border-radius:var(--radius); padding:32px; position:relative; box-shadow:var(--shadow-hover);">
+      <button id="closeModal" style="position:absolute; top:16px; right:16px; background:none; border:none; font-size:1.5rem; cursor:pointer; color:var(--text-muted);">&times;</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+  <script>
+    const categoryData = {
+      "Artisanal Breads": [
+        { name: "Slow-Fermented Sourdough", price: "₹220", desc: "Crispy crust with a soft, open-crumb interior." },
+        { name: "Garlic & Herb Focaccia", price: "₹180", desc: "Olive oil rich bread topped with fresh rosemary and roasted garlic." },
+        { name: "French Baguette", price: "₹120", desc: "Traditional long, thin loaf with a crackly crust." }
+      ],
+      "Pastries & Croissants": [
+        { name: "Classic Butter Croissant", price: "₹140", desc: "Flaky layers baked with French cultured butter." },
+        { name: "Almond Croissant", price: "₹180", desc: "Filled with rich almond frangipane and topped with toasted flakes." },
+        { name: "Pain au Chocolat", price: "₹160", desc: "Filled with two batons of dark Belgian chocolate." }
+      ],
+      "Custom Cakes": [
+        { name: "Red Velvet Cream Cheese", price: "₹320 / slice", desc: "Cocoa sponge layered with silky cream cheese frosting." },
+        { name: "Belgian Dark Chocolate", price: "₹350 / slice", desc: "Rich 60% dark chocolate ganache cake." },
+        { name: "Custom Event Orders", price: "Varies", desc: "Bespoke designs tailored for birthdays and weddings." }
+      ],
+      "Coffee & Drinks": [
+        { name: "Classic Cappuccino", price: "₹160", desc: "Double shot espresso with steamed milk foam." },
+        { name: "Classic Hot Chocolate", price: "₹190", desc: "Velvety dark chocolate topped with marshmallows." },
+        { name: "Iced Caramel Latte", price: "₹180", desc: "Espresso over ice with fresh milk and house caramel syrup." }
+      ]
+    };
+
+    const modal = document.getElementById('categoryModal');
+    const modalContent = document.getElementById('modalContent');
+    const closeModal = document.getElementById('closeModal');
+
+    document.querySelectorAll('.category-card').forEach(card => {
+      card.addEventListener('click', () => {
+        const catTitle = card.querySelector('h3').innerText;
+        const items = categoryData[catTitle] || [];
+        
+        let html = `<h3 style="font-family:'Playfair Display', serif; font-size:1.8rem; margin-bottom:16px; color:var(--text-main);">${catTitle}</h3>`;
+        html += `<div style="display:flex; flex-direction:column; gap:16px;">`;
+        
+        items.forEach(item => {
+          html += `
+            <div style="border-bottom:1px solid var(--border-color); padding-bottom:12px;">
+              <div style="display:flex; justify-content:space-between; font-weight:600; font-size:1.05rem;">
+                <span>${item.name}</span>
+                <span style="color:var(--accent-terracotta);">${item.price}</span>
+              </div>
+              <p style="font-size:0.85rem; color:var(--text-muted); margin-top:4px;">${item.desc}</p>
+            </div>
+          `;
+        });
+        
+        html += `</div>`;
+        html += `<a href="#order" onclick="document.getElementById('categoryModal').style.display='none'" class="btn btn-primary" style="width:100%; margin-top:24px;">Place an Order</a>`;
+        
+        modalContent.innerHTML = html;
+        modal.style.display = 'flex';
+      });
+    });
+
+    closeModal.addEventListener('click', () => {
+      modal.style.display = 'none';
+    });
+
+    window.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        modal.style.display = 'none';
+      }
+    });
+  </script>
+</body>
+</html>
